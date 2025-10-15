@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Generador de las N tablas de multiplicar</title>
+    <!--Vinculación con el archivo Javascript-->
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!--Creamos un título con el texto "Ejercicio 5 - Generador de las N tablas de multiplicar"-->
+    <h1>Ejercicio 5 - Generador de las N tablas de multiplicar</h1>
+
+    <!--
+    Formulario que:
+      -Pide un número, mínimo el 1 -> min="1"
+      -Es requerido -> required
+    -->
+    <form id="formulario_generador_de_tablas">
+      <label for="numero">Introduce un número:</label>
+      <input
+        type="number"
+        id="numero"
+        name="numero"
+        step="1"
+        min="1"
+        required
+      />
+      <!-- Botón que enviará el valor del input desde el evento submit que capturamos en el .js -->
+      <button type="submit">Agregar número</button>
+    </form>
+
+    <!--Creamos un div (contenedor) para mostrar las tablas-->
+    <div id="tablas"></div>
+  </body>
+</html>

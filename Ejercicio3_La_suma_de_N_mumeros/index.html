@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La suma de N números</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!--Creamos un título con el texto "Ejercicio 3 - La suma de N números"-->
+    <h1>Ejercicio 3 - La suma de 'N' números</h1>
+
+    <!-- Formulario que permite insertar un número entero, mínimo el 1 -->
+    <form id="formulario_suma_de_n_numeros">
+      <h2>Introduce un número entero</h2>
+
+      <!-- Etiqueta con el texto Número: -->
+      <label for="numero">Número:</label>
+
+      <!-- 
+      Input para introducir el número
+      No le he puesto validaciones en el html para que el usuario tenga la 
+      posibilidad de introducir un valor no válido y así mostrar el error
+      -->
+      <input id="numero" name="numero" value="1" />
+
+      <!-- Botón que enviará el valor del input del formulario -->
+      <button type="submit">Enviar</button>
+    </form>
+
+    <!-- Creamos un párrafo (con id resultado) donde se mostrará el mensaje final -->
+    <p id="resultado"></p>
+  </body>
+</html>

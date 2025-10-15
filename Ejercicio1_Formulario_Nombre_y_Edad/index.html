@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulario nombre y edad</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!--Creamos un título con el texto "Ejercicio 1 Formulario nombre y edad"-->
+    <h1>Ejercicio 1 - Formulario nombre y edad</h1>
+
+    <!-- Formulario para pedir el nombre y la edad. -->
+    <form id="formulario_nombre_y_edad">
+      <!-- Etiqueta con el texto nombre a la cual si clicamos en ella, el foco se irá al input con atributo name nombreDeUsuario -->
+      <label for="nombreDeUsuario">Nombre: </label>
+      <!-- 
+      Campo de texto, type="text" que:
+        -Permite sólo la introducción de caracteres (entre 3 y 50) de tipo texto, minlength="3" y maxlength="50" respectivamente
+        -Dicho texto sólo serán letras de la a a la z (mayúsculas o minúsculas), con tilde y la ñ (mayúscula o minúscula), pattern="^[A-Za-zÁÉÍÓÚáéíóúÑñ\s]+$"
+         Si el valor no cumple el patrón aparecerá El nombre solo puede contener letras y espacios, title="El nombre solo puede contener letras y espacios"
+        -El campo es requerido, es decir, que no se puede enviar vacío, required
+      -->
+      <input
+        type="text"
+        id="nombreDeUsuario"
+        name="nombreDeUsuario"
+        minlength="3"
+        maxlength="50"
+        pattern="^[A-Za-zÁÉÍÓÚáéíóúÑñ\s]+$"
+        title="El nombre solo puede contener letras y espacios"
+        required
+      />
+
+      <!-- Etiqueta con el texto nombre a la cual si clicamos en ella, el foco se irá al input con atributo name edadDelUsuario -->
+      <label for="edadDelUsuario">Edad: </label>
+      <!--
+      Campo de tipo numérico, type="number" que:
+        -Permite introducir un número entre 1 y 120, min="1" y max="120" respectivamente
+        -Tendrá un valor por defecto de 1
+        -El valor es requerido (el campo no puede estar vacío), required
+      -->
+      <input
+        type="number"
+        id="edadDelUsuario"
+        name="edadDelUsuario"
+        min="1"
+        max="120"
+        step="1"
+        value="1"
+        required
+      />
+
+      <!-- Botón que enviará todos los valores del formulario -->
+      <button type="submit">Enviar</button>
+    </form>
+
+    <!-- Creamos un párrafo (con id resultado) donde se mostrará el mensaje final -->
+    <p id="resultado"></p>
+  </body>
+</html>

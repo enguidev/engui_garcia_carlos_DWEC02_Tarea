@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+  <!--Lenguaje en español-->
+  <head>
+    <meta charset="UTF-8" />
+    <!--Tipo de codificación-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--Título en la pestaña-->
+    <title>Sumatoria</title>
+    <!--Vinculación con el archivo JavaScript externo-->
+    <script src="script.js" defer></script>
+    <!--Vinculación con el archivo css externo-->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!--Título-->
+    <h1>Ejercicio 4 - Sumatoria</h1>
+    <!---Mostramos las normas-->
+    <p id="normas">Normas:</p>
+    <ul>
+      <li>
+        Puede insertar cualquier número, entero o decimal que no supere el 50.
+      </li>
+      <li>La suma de los números no puede superar 50.</li>
+    </ul>
+
+    <form id="formulario_sumatoria_numeros_hasta_50">
+      <!--
+    Input que:
+        -Sólo admite números (type= "number") decimal o entero (step= "any")
+        -con id y name someNumber
+        -Tiene un placeholder que indica al usuario que debe introducir un número
+        -Es requerido (required)
+    -->
+      <input
+        type="number"
+        id="numero"
+        name="numero"
+        step="any"
+        placeholder="Introduce un número..."
+        required
+      />
+
+      <!--Botón para introducir los números del input-->
+      <button type="submit" id="button">Agregar número</button>
+    </form>
+
+    <!--Párrafo que mostrará el resultado de la sumatoria y la cantidad de números introducidos-->
+    <p id="resultado"></p>
+  </body>
+</html>

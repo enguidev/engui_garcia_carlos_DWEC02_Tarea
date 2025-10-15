@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Título de la pestaña -->
+    <title>Formulario mayor de tres números</title>
+
+    <!-- Enlazamos el script externo con defer para que cargue después del HTML -->
+    <script src="script.js" defer></script>
+
+    <!-- Enlazamos el archivo CSS externo -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Creamos un título con el texto "Ejercicio 2 - Mayor de tres números" -->
+    <h1>Ejercicio 2 - Mayor de tres números</h1>
+
+    <!-- Formulario para pedir tres números -->
+    <form id="formulario_mayor_de_tres">
+      <!-- Etiqueta con el texto Número 1 -->
+      <label for="numero1">Número 1:</label>
+      <!-- 
+        Campo numérico que:
+          - Permite introducir cualquier número real (decimal o negativo)
+          - Es requerido
+        -->
+      <input type="number" step="any" id="numero1" name="numero1" required />
+
+      <!-- Etiqueta con el texto Número 2 -->
+      <label for="numero2">Número 2:</label>
+      <!-- Campo numérico requerido -->
+      <input type="number" step="any" id="numero2" name="numero2" required />
+
+      <!-- Etiqueta con el texto Número 3 -->
+      <label for="numero3">Número 3:</label>
+
+      <!-- Campo numérico requerido -->
+      <input type="number" step="any" id="numero3" name="numero3" required />
+
+      <!-- Botón que enviará todos los valores del formulario -->
+      <button type="submit">Enviar</button>
+    </form>
+
+    <!-- Creamos un párrafo (con id resultado) donde se mostrará el mensaje final -->
+    <p id="resultado"></p>
+  </body>
+</html>
