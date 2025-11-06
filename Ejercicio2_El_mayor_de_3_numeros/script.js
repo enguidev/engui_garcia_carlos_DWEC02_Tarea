@@ -1,4 +1,4 @@
-// Recuperamos los elementos del htm que necesitamos //
+// Recuperamos los elementos del HTML que necesitamos //
 
 // Recuperamos el formulario del HTML
 const formulario = document.getElementById("formulario_mayor_de_tres");
