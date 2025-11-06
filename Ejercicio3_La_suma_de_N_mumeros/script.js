@@ -3,7 +3,7 @@
 // Recuperamos el formulario del HTML
 const formulario = document.getElementById("formulario_suma_de_n_numeros");
 
-// recuperamos el input numérico
+// Recuperamos el input numérico
 const numero = document.getElementById("numero");
 
 // Recuperamos el párrafo donde se mostrará el resultado
